@@ -4,7 +4,7 @@ close all;
 tic;
 
 %% 1. SYSTEM PARAMETERS
-% Core 77 GHz FMCW waveform & sampling setup. Notice R_nyquist is set by Fs/2,
+% Core 77 GHz FMCW waveform & sampling setup. R_nyquist is set by Fs/2,
 % so targets beyond R_nyquist fold in range and wrap in beat frequency at the ADC.
 c = 3e8;
 fc = 77e9;
