@@ -30,7 +30,7 @@ This repository contains a collection of MATLAB scripts designed for Frequency M
   - **Realistic Analog Front-End:** Simulates at **480 MHz (`8x` of 60 MHz)** so the **25 MHz** Butterworth IF filter acts on the true beat frequency before `1:8:end` decimation introduces ADC aliasing—allowing a common 25 MHz IF filter across both within-Nyquist and beyond-Nyquist cases.
 
   #### How to Run
-  1. Open the script in MATLAB (Signal Processing Toolbox required; Parallel Computing Toolbox optional for `parfor`).
+  1. Open the script in MATLAB with the required tools.
   2. In **Section 2**, select **Case 1 (`Within Nyquist`)** or **Case 2 (`Beyond Nyquist`)**.
   3. Run the script to generate **Range/Velocity RMSE vs. SNR** (`-30 dB` to `+30 dB`) and **Range Error CDF** (`10 dB` SNR) plots comparing both methods.
 
