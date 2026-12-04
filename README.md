@@ -19,7 +19,7 @@ This repository contains a collection of MATLAB scripts designed for Frequency M
 - **`iff_noise_monteCarlo.m`**  
   ### Unambiguous Range–Velocity Estimation in FMCW Radar (FFT vs. Proposed FFT + IFF)
 
-  MATLAB simulation comparing **Standard 2D FFT** against the **Proposed FFT + IFF (Instantaneous Frequency Filtering)** method for multi-target range and velocity estimation in a 77 GHz FMCW radar.
+  MATLAB simulation comparing **Standard 2D FFT** against the **Proposed FFT + IFF (Instantaneous Frequency Fitting)** method for multi-target range and velocity estimation in a 77 GHz FMCW radar.
 
   #### Core Problem & Solution
   - **Why Pure FFT Fails (Aliasing Issue):** When targets sit beyond the Nyquist unambiguous range ($R_{\text{Nyquist}} =235\text{ m}$ at $F_s = 60\text{ MHz}$), their beat frequencies exceed $F_s/2$ and fold into the baseband spectrum. Standard 2D FFT peak picking only reads the folded range ($R_{\text{alias}}$) and cannot tell whether a peak came from inside the first Nyquist zone or wrapped over from a farther range, leading to large range errors.
